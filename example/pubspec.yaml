@@ -14,6 +14,7 @@ dependencies:
     # When depending on this package from a real application you should use:
     #   flutter_slds_icons: ^x.y.z
     path: ../
+    version: 2.0.4
 
 dev_dependencies:
   dart_lintz: 2.2.0
